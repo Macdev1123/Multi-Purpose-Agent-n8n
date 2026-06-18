@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="12" fill="#005571"/>
+  <path d="M25 30 L45 30 L45 40 L25 40 Z" fill="#FEC514"/>
+  <path d="M25 45 L45 45 L45 70 L25 70 Z" fill="#00BFB3"/>
+  <path d="M50 25 L70 25 L70 70 L50 70 Z" fill="#F04E98"/>
+  <path d="M75 35 L85 35 L85 70 L75 70 Z" fill="#FEC514"/>
+  <text x="50" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">ELK</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="12" fill="#231F20"/>
+  <!-- Central circle -->
+  <circle cx="50" cy="50" r="15" fill="#fff"/>
+  <!-- Three nodes around -->
+  <circle cx="30" cy="30" r="8" fill="#50E6FF"/>
+  <circle cx="70" cy="30" r="8" fill="#50E6FF"/>
+  <circle cx="50" cy="75" r="8" fill="#50E6FF"/>
+  <!-- Connection lines -->
+  <line x1="35" y1="35" x2="43" y2="43" stroke="#50E6FF" stroke-width="3"/>
+  <line x1="65" y1="35" x2="57" y2="43" stroke="#50E6FF" stroke-width="3"/>
+  <line x1="50" y1="68" x2="50" y2="60" stroke="#50E6FF" stroke-width="3"/>
+  <!-- Letter K in center -->
+  <path d="M47 45v10h2v-4l3 4h2.5l-3.5-5 3.5-5h-2.5l-3 4v-4h-2z" fill="#231F20" font-weight="bold"/>
+  <!-- Stream lines decoration -->
+  <path d="M15 50h10M15 45h8M15 55h8" stroke="#50E6FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M75 50h10M77 45h8M77 55h8" stroke="#50E6FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+</svg>
